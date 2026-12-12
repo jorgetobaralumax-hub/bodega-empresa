@@ -1,1 +1,1 @@
-# bodega-empresa
+# inventario-bodega
